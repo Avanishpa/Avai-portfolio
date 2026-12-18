@@ -33,6 +33,20 @@ const DUMMY_PROJECTS=[
         sourceLink:'https://colocio-twenty-git-development-aenon.vercel.app/',
         livelink:"https://colocio-twenty-git-development-aenon.vercel.app/",
         lastUpdated:'April 2024 - Continue'
+    },
+    {
+        projectTitle:'My Fast Food – Food Stall Management System',
+        description: 'An intuitive and mobile-responsive Food Stall Management System that simplifies daily sales tracking, expense management, product sales monitoring, and profit/loss reporting. Designed to help small food business owners manage their operations efficiently through a centralized digital platform',
+        sourceLink:'https://my-fast-food-backend.onrender.com/',
+        livelink:"https://my-fast-food-backend.onrender.com/",
+        lastUpdated:'December 2026'
+    },
+    {
+        projectTitle:'Homemade Shop',
+        description: 'Designed and developed a responsive E-Commerce platform for homemade products, featuring product browsing, shopping cart functionality, customer authentication, order management, and an admin dashboard to simplify online business operations.',
+        sourceLink:'https://handmade-shop-two.vercel.app/',
+        livelink:"https://handmade-shop-two.vercel.app/",
+        lastUpdated:'Nov - 2026 --- continue'
     }
 ];
 const ProjectsData={DUMMY_PROJECTS};
